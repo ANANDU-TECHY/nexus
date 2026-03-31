@@ -46,29 +46,17 @@ What makes it useful:
 
 ---
 
-## Proof of Google AI Usage
 
-Attach screenshots in a `/proof` folder:
 
-![AI Proof](./proof/screenshot1.png)
+## Screenshots 
 
+![Landing](./assets/nexus-landing.jpeg)  
+![Dashboard](./assets/nexus-dashboard.jpeg)  
+![Skill Tree](./assets/nexus-skilltree.jpeg)  
+![Multi Brain](./assets/nexus-multibrain.jpeg)  
+![Learning Graph](./assets/nexus-learning-graph.jpeg)  
 ---
 
-
-## Screenshots
-
-![Screenshot1](./assets/nexus-landing.jpeg)
-![Screenshot2](./assets/nexus-dashboard.jpeg)
-![Screenshot3](./assets/nexus-skilltree.jpeg)
-![Screenshot4](./assets/nexus-multibrain.jpeg)
-![Screenshot5](./assets/nexus-learning-graph.jpeg)
-
----
-
-## Demo Video
-
-Upload your demo video to Google Drive and paste the shareable link here(max 3 minutes).
-[Watch Demo](#)
 
 ---
 
