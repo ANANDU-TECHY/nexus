@@ -1,54 +1,20 @@
-# Project Name
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 
-## Problem Statement
-Explain clearly what problem your project is solving.
+# Run and deploy your AI Studio app
 
-## Project Description
-Describe your solution, how it works, and what makes it useful.
+This contains everything you need to run your app locally.
 
----
+View your app in AI Studio: https://ai.studio/apps/a32e5cc6-2f09-4bb7-9b4e-2ea117ab6ab3
 
-## Google AI Usage
-### Tools / Models Used
-- 
+## Run Locally
 
-### How Google AI Was Used
-Explain clearly how AI is integrated into your project.
+**Prerequisites:**  Node.js
 
----
 
-## Proof of Google AI Usage
-Attach screenshots in a `/proof` folder:
-
-![AI Proof](./proof/screenshot1.png)
-
----
-
-## Screenshots 
-Add project screenshots:
-
-![Screenshot1](./assets/screenshot1.png)  
-![Screenshot2](./assets/screenshot2.png)
-
----
-
-## Demo Video
-Upload your demo video to Google Drive and paste the shareable link here(max 3 minutes).
-[Watch Demo](#)
-
----
-
-## Installation Steps
-
-```bash
-# Clone the repository
-git clone <your-repo-link>
-
-# Go to project folder
-cd project-name
-
-# Install dependencies
-npm install
-
-# Run the project
-npm start
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
